@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Toronto's trusted plumbing experts. Red Seal certified plumbers available 24/7 for emergency repairs, installations, drain cleaning. Serving Toronto, Scarborough, Markham. Call (647) 269-5652">
+    <meta name="keywords" content="Toronto plumber, emergency plumbing, drain cleaning Toronto, licensed plumber, plumbing repairs, residential plumbing, commercial plumbing">
+    <meta name="geo.region" content="CA-ON">
+    <meta name="geo.placename" content="Toronto">
+    <meta property="og:title" content="Teflon Plumbing - Toronto's Trusted Plumbing Experts Since Day One">
+    <meta property="og:description" content="Red Seal certified, WSIB insured, eco-friendly plumbing solutions. Emergency service available 24/7.">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://teflonplumbing.ca/">
+    <title>Expert Plumbing Services Toronto | Teflon Plumbing - Red Seal Certified</title>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Plumber",
+      "name": "Teflon Plumbing & Mechanical Services",
+      "image": "https://teflonplumbing.ca/wp-content/uploads/2025/11/logo.png",
+      "url": "https://teflonplumbing.ca/",
+      "telephone": "(647) 269-5652",
+      "email": "Info.teflonplumbing@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toronto",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "priceRange": "$$",
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "06:00",
+        "closes": "23:00"
+      }],
+      "areaServed": ["Toronto", "Scarborough", "Markham", "East York", "Durham Region"]
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #0891b2;
+            --primary-dark: #0e7490;
+            --secondary: #06b6d4;
+            --accent: #22d3ee;
+            --dark: #0f172a;
+            --dark-light: #1e293b;
+            --text: #0f172a;
+            --text-muted: #64748b;
+            --bg: #ffffff;
+            --bg-light: #f1f5f9;
+            --success: #14b8a6;
+            --warning: #f59e0b;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+        }
+        
+        /* Top Bar */
+        .top-bar {
+            background: var(--dark);
+            color: white;
+            padding: 0.5rem 0;
+            font-size: 0.875rem;
+        }
+        
+        .top-bar-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .emergency-banner {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: var(--accent);
+        }
+        
+        /* Navigation */
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+            color: var(--dark);
+        }
+        
+        .brand-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+        }
+        
+        .brand-text h1 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+        
+        .brand-tagline {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-cta {
+            background: var(--primary);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .nav-cta:hover {
+            background: var(--primary-dark);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* Hero */
+        .hero {
+            background: var(--dark);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 50%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            opacity: 0.9;
+            clip-path: polygon(20% 0%, 100% 0%, 100% 100%, 0% 100%);
+        }
+        
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 6rem 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-text h2 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+        
+        .hero-text .highlight {
+            color: var(--accent);
+        }
+        
+        .hero-description {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+            opacity: 0.95;
+        }
+        
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent);
+            display: block;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 0.875rem;
+            opacity: 0.9;
+        }
+        
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-light {
+            background: white;
+            color: var(--dark);
+        }
+        
+        .btn-light:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .btn-outline:hover {
+            background: white;
+            color: var(--dark);
+        }
+        
+        .hero-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+        }
+        
+        .form-title {
+            color: var(--dark);
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+        
+        .form-group label {
+            display: block;
+            color: var(--dark);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 0.875rem;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.875rem;
+            border: 2px solid var(--bg-light);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        
+        .btn-submit {
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 1rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1.0625rem;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s;
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(8, 145, 178, 0.3);
+        }
+        
+        /* Features Strip */
+        .features-strip {
+            background: var(--bg-light);
+            padding: 3rem 2rem;
+        }
+        
+        .features-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            flex-shrink: 0;
+        }
+        
+        .feature-text h3 {
+            font-size: 1.0625rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+            color: var(--dark);
+        }
+        
+        .feature-text p {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+        
+        /* Services */
+        .services {
+            padding: 6rem 2rem;
+            background: white;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .section-subtitle {
+            color: var(--primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+        }
+        
+        .section-title {
+            font-size: 2.75rem;
+            font-weight: 900;
+            color: var(--dark);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .section-desc {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background: white;
+            border: 2px solid var(--bg-light);
+            border-radius: 16px;
+            padding: 2.5rem;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+            transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-number {
+            color: var(--bg-light);
+            font-size: 4rem;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: -1.5rem;
+        }
+        
+        .service-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        .service-card p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+        
+        .service-features {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-features li {
+            padding: 0.5rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            color: var(--text);
+            font-size: 0.9375rem;
+        }
+        
+        .service-features li::before {
+            content: '→';
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.25rem;
+        }
+        
+        .service-link {
+            color: var(--primary);
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: gap 0.3s;
+        }
+        
+        .service-link:hover {
+            gap: 1rem;
+        }
+        
+        /* Why Choose Us */
+        .why-choose {
+            padding: 6rem 2rem;
+            background: var(--dark);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .why-choose::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(8, 145, 178, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .why-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .why-text h2 {
+            font-size: 2.75rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .why-text p {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+        
+        .why-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s;
+        }
+        
+        .why-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+        }
+        
+        .why-item-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .why-item h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+        
+        .why-item p {
+            font-size: 0.9375rem;
+            opacity: 0.8;
+            line-height: 1.6;
+            margin: 0;
+        }
+        
+        /* Certifications */
+        .certifications {
+            padding: 6rem 2rem;
+            background: var(--bg-light);
+        }
+        
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .cert-badge {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+        
+        .cert-badge:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+            border-color: var(--primary);
+        }
+        
+        .cert-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin: 0 auto 1.5rem;
+            color: white;
+        }
+        
+        .cert-badge h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+            font-weight: 700;
+        }
+        
+        .cert-badge p {
+            color: var(--text-muted);
+            font-size: 0.9375rem;
+            line-height: 1.7;
+        }
+        
+        /* CTA Banner */
+        .cta-banner {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="80" height="80" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="30" fill="rgba(255,255,255,0.05)"/></svg>');
+        }
+        
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .cta-banner h2 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .cta-banner p {
+            font-size: 1.25rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+        }
+        
+        .cta-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            background: white;
+            color: var(--dark);
+            padding: 1.5rem 3rem;
+            border-radius: 12px;
+            font-size: 1.75rem;
+            font-weight: 800;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+        
+        .cta-phone:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 4rem 2rem 2rem;
+        }
+        
+        .footer-main {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-brand h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-brand p {
+            opacity: 0.8;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-contact {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        
+        .footer-contact a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.9;
+            transition: opacity 0.3s;
+        }
+        
+        .footer-contact a:hover {
+            opacity: 1;
+            color: var(--accent);
+        }
+        
+        .footer-section h4 {
+            font-size: 1.0625rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 5px;
+        }
+        
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            opacity: 0.7;
+            font-size: 0.875rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-content,
+            .why-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .footer-main {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-text h2 {
+                font-size: 2.25rem;
+            }
+            
+            .section-title,
+            .why-text h2,
+            .cta-banner h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-main {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="emergency-banner">
+                ⚡ 24/7 Emergency Plumbing Service Available
+            </div>
+            <div class="social-links">
+                <span>Mon-Fri: 6AM - 11PM</span>
+            </div>
+        </div>
+    </div>
+    
+    <nav>
+        <div class="nav-content">
+            <a href="https://teflonplumbing.ca/" class="brand">
+                <div class="brand-icon">🔧</div>
+                <div class="brand-text">
+                    <h1>Teflon Plumbing</h1>
+                    <div class="brand-tagline">Red Seal Certified Experts</div>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-choose">Why Us</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="https://teflonplumbing.ca/about-us/">About</a></li>
+                <li><a href="tel:6472695652" class="nav-cta">📞 (647) 269-5652</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>Toronto's Most <span class="highlight">Trusted Plumbing</span> Experts</h2>
+                <p class="hero-description">From emergency repairs to complete installations, we deliver expert plumbing solutions with unmatched reliability and professionalism.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">24/7</span>
+                        <span class="stat-label">Emergency Service</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">Satisfaction Rate</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">Red Seal</span>
+                        <span class="stat-label">Certified Team</span>
+                    </div>
+                </div>
+                
+                <div class="hero-actions">
+                    <a href="tel:6472695652" class="btn btn-light">
+                        📞 Call Now: (647) 269-5652
+                    </a>
+                    <a href="#services" class="btn btn-outline">
+                        View Services →
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-form">
+                <h3 class="form-title">Request a Free Quote</h3>
+                <form>
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" placeholder="John Smith" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" placeholder="(647) 123-4567" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Service Needed *</label>
+                        <select required>
+                            <option value="">Select a service</option>
+                            <option>Emergency Repair</option>
+                            <option>Drain Cleaning</option>
+                            <option>Bathroom Plumbing</option>
+                            <option>Kitchen Plumbing</option>
+                            <option>Installation</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="3" placeholder="Describe your plumbing needs..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Get Your Free Quote →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <section class="features-strip">
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">⚡</div>
+                <div class="feature-text">
+                    <h3>Fast Response Time</h3>
+                    <p>Same-day service available</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💰</div>
+                <div class="feature-text">
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden fees, ever</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🛡️</div>
+                <div class="feature-text">
+                    <h3>Fully Insured</h3>
+                    <p>WSIB coverage included</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">✅</div>
+                <div class="feature-text">
+                    <h3>Quality Guaranteed</h3>
+                    <p>Workmanship warranty</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">WHAT WE DO</div>
+                <h2 class="section-title">Complete Plumbing Services</h2>
+                <p class="section-desc">Comprehensive solutions for every plumbing challenge. Our Red Seal certified technicians handle everything from routine maintenance to complex installations.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <h3>Emergency Plumbing</h3>
+                    <p>When disaster strikes, we're ready. 24/7 emergency response for urgent plumbing issues.</p>
+                    <ul class="service-features">
+                        <li>Burst pipe repairs</li>
+                        <li>Emergency leak fixes</li>
+                        <li>Sewer backups</li>
+                        <li>Water heater failures</li>
+                    </ul>
+                    <a href="tel:6472695652" class="service-link">Call Emergency Line →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <h3>Drain & Sewer Solutions</h3>
+                    <p>Advanced drain cleaning and sewer line services to keep your system flowing.</p>
+                    <ul class="service-features">
+                        <li>Hydro-jetting services</li>
+                        <li>Camera inspections</li>
+                        <li>Sewer line replacement</li>
+                        <li>Root removal</li>
+                    </ul>
+                    <a href="https://teflonplumbing.ca/toronto-drain-sewer/" class="service-link">Learn More →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <h3>Bathroom Renovations</h3>
+                    <p>Transform your bathroom with expert plumbing installations and upgrades.</p>
+                    <ul class="service-features">
+                        <li>Complete bathroom plumbing</li>
+                        <li>Fixture installations</li>
+                        <li>Shower & tub upgrades</li>
+                        <li>Toilet replacements</li>
+                    </ul>
+                    <a href="https://teflonplumbing.ca/toronto-plumbing/bathroom/" class="service-link">Explore Options →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-number">04</div>
+                    <h3>Kitchen Plumbing</h3>
+                    <p>Professional kitchen plumbing services for functionality and efficiency.</p>
+                    <ul class="service-features">
+                        <li>Sink & faucet installation</li>
+                        <li>Garbage disposal setup</li>
+                        <li>Dishwasher connections</li>
+                        <li>Water filtration systems</li>
+                    </ul>
+                    <a href="https://teflonplumbing.ca/toronto-plumbing/kitchen/" class="service-link">Get Started →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-number">05</div>
+                    <h3>Water Heater Services</h3>
+                    <p>Installation, repair, and maintenance for all types of water heaters.</p>
+                    <ul class="service-features">
+                        <li>Tank & tankless systems</li>
+                        <li>Energy-efficient upgrades</li>
+                        <li>Repair & diagnostics</li>
+                        <li>Annual maintenance</li>
+                    </ul>
+                    <a href="https://teflonplumbing.ca/toronto-plumbing/" class="service-link">View Details →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-number">06</div>
+                    <h3>Commercial Plumbing</h3>
+                    <p>Specialized services for businesses, offices, and industrial facilities.</p>
+                    <ul class="service-features">
+                        <li>Preventive maintenance</li>
+                        <li>Code compliance</li>
+                        <li>Large-scale installations</li>
+                        <li>Emergency commercial service</li>
+                    </ul>
+                    <a href="https://teflonplumbing.ca/contact-us/" class="service-link">Request Quote →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="why-choose" class="why-choose">
+        <div class="why-content">
+            <div class="why-text">
+                <h2>Why Toronto Trusts Teflon Plumbing</h2>
+                <p>We've built our reputation on delivering exceptional service, technical expertise, and unwavering reliability. When you choose Teflon Plumbing, you're choosing a team that treats your property like our own.</p>
+                <a href="https://teflonplumbing.ca/about-us/" class="btn btn-light">Learn About Us →</a>
+            </div>
+            
+            <div class="why-grid">
+                <div class="why-item">
+                    <span class="why-item-icon">🏆</span>
+                    <h3>Red Seal Excellence</h3>
+                    <p>Nationally certified plumbers with proven expertise and professionalism.</p>
+                </div>
+                
+                <div class="why-item">
+                    <span class="why-item-icon">🌱</span>
+                    <h3>Eco-Friendly</h3>
+                    <p>Green Plumber certified with sustainable, water-saving solutions.</p>
+                </div>
+                
+                <div class="why-item">
+                    <span class="why-item-icon">🛡️</span>
+                    <h3>Fully Protected</h3>
+                    <p>Complete WSIB coverage and comprehensive liability insurance.</p>
+                </div>
+                
+                <div class="why-item">
+                    <span class="why-item-icon">⚡</span>
+                    <h3>Always Available</h3>
+                    <p>24/7 emergency service because plumbing problems don't wait.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">CREDENTIALS</div>
+                <h2 class="section-title">Certified. Qualified. Trusted.</h2>
+                <p class="section-desc">Our certifications aren't just credentials—they're your guarantee of professional service, safety compliance, and industry-leading expertise.</p>
+            </div>
+            
+            <div class="cert-grid">
+                <div class="cert-badge">
+                    <div class="cert-icon">🏆</div>
+                    <h3>Red Seal Certified</h3>
+                    <p>Canada's highest standard of trade qualification, ensuring expert-level plumbing knowledge and skills.</p>
+                </div>
+                
+                <div class="cert-badge">
+                    <div class="cert-icon">🛡️</div>
+                    <h3>WSIB Registered</h3>
+                    <p>Full workplace safety insurance coverage protecting you and our team on every job.</p>
+                </div>
+                
+                <div class="cert-badge">
+                    <div class="cert-icon">⚠️</div>
+                    <h3>WHMIS Trained</h3>
+                    <p>Certified in safe handling of hazardous materials, meeting all Canadian safety standards.</p>
+                </div>
+                
+                <div class="cert-badge">
+                    <div class="cert-icon">🚑</div>
+                    <h3>First Aid/CPR</h3>
+                    <p>Emergency-ready technicians certified in first aid and CPR for on-site safety.</p>
+                </div>
+                
+                <div class="cert-badge">
+                    <div class="cert-icon">🌱</div>
+                    <h3>Green Plumber</h3>
+                    <p>Eco-friendly plumbing solutions focused on water conservation and sustainability.</p>
+                </div>
+                
+                <div class="cert-badge">
+                    <div class="cert-icon">✅</div>
+                    <h3>Licensed & Insured</h3>
+                    <p>Fully licensed with comprehensive liability insurance for complete peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="cta-banner">
+        <div class="cta-content">
+            <h2>Ready to Solve Your Plumbing Issues?</h2>
+            <p>Our expert team is standing by to provide fast, reliable service. Call now for immediate assistance or schedule your appointment.</p>
+            <a href="tel:6472695652" class="cta-phone">
+                📞 (647) 269-5652
+            </a>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="footer-main">
+            <div class="footer-brand">
+                <h3>Teflon Plumbing</h3>
+                <p>Toronto's trusted plumbing experts delivering professional, certified services to residential and commercial clients across the GTA.</p>
+                <div class="footer-contact">
+                    <a href="tel:6472695652">📞 (647) 269-5652</a>
+                    <a href="tel:6472861517">📞 (647) 286-1517</a>
+                    <a href="mailto:Info.teflonplumbing@gmail.com">📧 Info.teflonplumbing@gmail.com</a>
+                    <span>🕐 Mon-Fri: 6AM - 11PM</span>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="https://teflonplumbing.ca/">Home</a></li>
+                    <li><a href="https://teflonplumbing.ca/about-us/">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="https://teflonplumbing.ca/contact-us/">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="https://teflonplumbing.ca/toronto-plumbing/">Plumbing Services</a></li>
+                    <li><a href="https://teflonplumbing.ca/toronto-drain-sewer/">Drain & Sewer</a></li>
+                    <li><a href="https://teflonplumbing.ca/toronto-plumbing/bathroom/">Bathroom</a></li>
+                    <li><a href="https://teflonplumbing.ca/toronto-plumbing/kitchen/">Kitchen</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Service Areas</h4>
+                <ul class="footer-links">
+                    <li>Downtown Toronto</li>
+                    <li>Scarborough</li>
+                    <li>Markham</li>
+                    <li>East York</li>
+                    <li>Durham Region</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Teflon Plumbing & Mechanical Services. All rights reserved. | Professional plumbing services in Toronto.</p>
+        </div>
+    </footer>
+</body>
+</html>
